@@ -16,7 +16,7 @@ targets:
         UILaunchStoryboardName: ""
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
-          UIBackgroundModes:
+        UIBackgroundModes:
           - audio
         NSAppTransportSecurity:
           NSAllowsArbitraryLoads: true
